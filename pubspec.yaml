@@ -1,0 +1,27 @@
+name: hubwork
+publish_to: none
+description: HubWork Business Center — gestão de salas e reservas.
+version: 2.0.0+2
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  supabase_flutter: ^2.10.0
+  mqtt_client: ^10.12.0
+  intl: any
+  web: ^1.1.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+  fonts:
+    - family: Jost
+      fonts:
+        - asset: fonts/Jost.ttf
